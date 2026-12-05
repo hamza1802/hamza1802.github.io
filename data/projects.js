@@ -10,9 +10,10 @@ window.PORTFOLIO_DATA = {
     education: 'ESPRIT School of Engineering',
     focus: 'Systems · Security · Web',
     github: 'https://github.com/hamza1802',
-    // Edit your personal email and LinkedIn handle below:
-    email: 'contact@hamza1802.dev',
-    linkedin: 'https://www.linkedin.com/in/hamza1802/'
+    email: 'bgh.hamza.2005@gmail.com',
+    linkedin: 'https://www.linkedin.com/in/hamza-bgh-10149b2b8/',
+    whatsapp: '+216 21936627',
+    whatsappUrl: 'https://wa.me/21621936627'
   },
 
   featuredIds: [

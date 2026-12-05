@@ -35,6 +35,8 @@
     emailEl.href = `mailto:${profile.email}`;
     document.getElementById('contact-email-label').textContent = `${profile.email} ↗`;
     document.getElementById('contact-linkedin').href = profile.linkedin;
+    document.getElementById('contact-whatsapp').href = profile.whatsappUrl;
+    document.getElementById('contact-whatsapp-label').textContent = `${profile.whatsapp} ↗`;
   }
 
   function renderFeatured() {
