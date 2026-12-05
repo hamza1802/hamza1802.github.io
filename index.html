@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hamza Bgh — Software &amp; Systems Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Hamza Bgh (hamza1802) — Systems, LLM Agent Security, Full-Stack Web, and Mobile Engineering at ESPRIT, Tunisia."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="mono brand-text" id="brand-monogram">HAMZA BGH</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#selected">Selected</a>
+        <a href="#index">Index</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="topbar-meta mono">
+        <span class="hide-sm">ESPRIT · TUNISIA</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-kicker mono">
+          <span>PORTFOLIO / 2026</span>
+          <span class="kicker-sep">—</span>
+          <span id="hero-handle">@hamza1802</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-title-col">
+            <h1 id="hero-headline">
+              Building resilient systems, developer tools, and fast digital products.
+            </h1>
+          </div>
+
+          <div class="hero-side-col">
+            <p class="hero-bio" id="hero-bio"></p>
+            <div class="hero-actions">
+              <a href="#selected" class="btn btn-primary">Selected Work <span aria-hidden="true">↓</span></a>
+              <a
+                href="https://github.com/hamza1802"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost"
+                id="hero-github"
+              >
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <dl class="meta-strip">
+          <div class="meta-cell">
+            <dt class="mono">EDUCATION</dt>
+            <dd id="meta-education">ESPRIT School of Engineering</dd>
+          </div>
+          <div class="meta-cell">
+            <dt class="mono">LOCATION</dt>
+            <dd id="meta-location">Tunis, Tunisia</dd>
+          </div>
+          <div class="meta-cell">
+            <dt class="mono">ARCHIVE</dt>
+            <dd id="meta-count">13 Public Projects</dd>
+          </div>
+          <div class="meta-cell">
+            <dt class="mono">FOCUS</dt>
+            <dd id="meta-focus">Systems · Security · Web</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section id="selected" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num mono">01 / SELECTED WORK</span>
+            <h2>Featured Projects</h2>
+          </div>
+          <p class="section-note">
+            Deep dives into security architecture, graphics, emulation, and production web systems.
+          </p>
+        </div>
+
+        <div id="featured-list" class="featured-list"></div>
+      </div>
+    </section>
+
+    <!-- COMPLETE INDEX -->
+    <section id="index" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num mono">02 / COMPLETE INDEX</span>
+            <h2>Project Archive</h2>
+          </div>
+
+          <div class="index-controls">
+            <div class="filter-bar" role="tablist" aria-label="Filter projects by category" id="filter-bar">
+              <button type="button" class="filter-btn is-active" data-category="All" role="tab" aria-selected="true">
+                All
+              </button>
+              <button type="button" class="filter-btn" data-category="Systems" role="tab" aria-selected="false">
+                Systems
+              </button>
+              <button type="button" class="filter-btn" data-category="Web" role="tab" aria-selected="false">
+                Web
+              </button>
+              <button type="button" class="filter-btn" data-category="Mobile" role="tab" aria-selected="false">
+                Mobile
+              </button>
+              <button type="button" class="filter-btn" data-category="AI & Automation" role="tab" aria-selected="false">
+                AI &amp; Automation
+              </button>
+            </div>
+
+            <label class="search-wrap" aria-label="Search projects">
+              <span class="mono search-prefix">/</span>
+              <input
+                type="search"
+                id="project-search"
+                placeholder="Filter by name or stack..."
+                autocomplete="off"
+              />
+            </label>
+          </div>
+        </div>
+
+        <div class="archive-table-head mono">
+          <span>NO.</span>
+          <span>PROJECT</span>
+          <span>CATEGORY</span>
+          <span>STACK</span>
+          <span class="align-right">LINK</span>
+        </div>
+
+        <div id="archive-list" class="archive-list"></div>
+        <p id="archive-empty" class="archive-empty mono" hidden>
+          No matching projects found. Clear the filter or search query.
+        </p>
+      </div>
+    </section>
+
+    <!-- STACK MATRIX -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num mono">03 / CAPABILITIES</span>
+            <h2>Technical Stack</h2>
+          </div>
+          <p class="section-note">
+            Languages, runtimes, and tools used across shipped projects.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <article class="stack-col">
+            <h3 class="mono">01 · SYSTEMS &amp; LOW-LEVEL</h3>
+            <ul>
+              <li>TypeScript / Node.js</li>
+              <li>C (SDL 1.2)</li>
+              <li>Java (OOP)</li>
+              <li>UEFI / NVRAM Tooling</li>
+              <li>CPU Emulation &amp; Graphics</li>
+            </ul>
+          </article>
+
+          <article class="stack-col">
+            <h3 class="mono">02 · WEB &amp; REAL-TIME</h3>
+            <ul>
+              <li>React 18 / 19 &amp; Vite</li>
+              <li>Tailwind CSS &amp; Konva.js</li>
+              <li>Express &amp; Socket.IO</li>
+              <li>Cloudflare Workers &amp; D1</li>
+              <li>PostgreSQL &amp; Redis</li>
+            </ul>
+          </article>
+
+          <article class="stack-col">
+            <h3 class="mono">03 · MOBILE &amp; CLIENT</h3>
+            <ul>
+              <li>Flutter &amp; Dart</li>
+              <li>Provider State Management</li>
+              <li>SQLite FFI &amp; Hive</li>
+              <li>Local Notifications</li>
+              <li>Offline Geolocation / Adhan</li>
+            </ul>
+          </article>
+
+          <article class="stack-col">
+            <h3 class="mono">04 · AI &amp; AUTOMATION</h3>
+            <ul>
+              <li>Python &amp; FastAPI</li>
+              <li>LLM Agent Security (SENTINEL)</li>
+              <li>Playwright &amp; GraphQL Interception</li>
+              <li>Flask &amp; Pydantic</li>
+              <li>Automated Testing (pytest, node:test)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-contact">
+      <div class="container contact-grid">
+        <div>
+          <span class="section-num mono">04 / CONTACT</span>
+          <h2>Let’s work together.</h2>
+          <p class="contact-copy">
+            Open to software engineering internships, systems &amp; AI security collaborations, and full-stack product builds.
+          </p>
+        </div>
+
+        <div class="contact-links">
+          <a href="https://github.com/hamza1802" target="_blank" rel="noopener noreferrer" class="contact-row" id="contact-github">
+            <span class="mono">GITHUB</span>
+            <span>github.com/hamza1802 ↗</span>
+          </a>
+          <a href="mailto:contact@hamza1802.dev" class="contact-row" id="contact-email">
+            <span class="mono">EMAIL</span>
+            <span id="contact-email-label">contact@hamza1802.dev ↗</span>
+          </a>
+          <a href="https://www.linkedin.com/in/hamza1802/" target="_blank" rel="noopener noreferrer" class="contact-row" id="contact-linkedin">
+            <span class="mono">LINKEDIN</span>
+            <span>linkedin.com/in/hamza1802 ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner mono">
+      <span>© 2026 HAMZA BGH — SWISS MONOCHROME EDITION</span>
+      <a href="#top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <!-- PROJECT INSPECTOR MODAL -->
+  <div id="project-modal" class="modal-backdrop" hidden aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-top">
+        <span id="modal-index" class="mono modal-index">01</span>
+        <button type="button" id="modal-close" class="modal-close mono" aria-label="Close project details">
+          CLOSE [ESC]
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <p id="modal-category" class="mono modal-category"></p>
+        <h2 id="modal-title"></h2>
+        <p id="modal-subtitle" class="modal-subtitle"></p>
+
+        <div id="modal-image-wrap" class="modal-image-wrap" hidden>
+          <img id="modal-image" src="" alt="" />
+        </div>
+
+        <p id="modal-summary" class="modal-summary"></p>
+
+        <div class="modal-block">
+          <h3 class="mono">ARCHITECTURE &amp; HIGHLIGHTS</h3>
+          <ul id="modal-highlights" class="modal-highlights"></ul>
+        </div>
+
+        <div class="modal-block">
+          <h3 class="mono">STACK</h3>
+          <div id="modal-stack" class="tag-list"></div>
+        </div>
+      </div>
+
+      <div class="modal-foot">
+        <a id="modal-repo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          View Repository ↗
+        </a>
+        <a id="modal-live" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" hidden>
+          Live Site ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
