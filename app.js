@@ -53,6 +53,10 @@
           .map((t) => `<span class="tag">${escapeHtml(t)}</span>`)
           .join('');
 
+        const repoBtn = item.repo
+          ? `<a href="${escapeHtml(item.repo)}" target="_blank" rel="noopener noreferrer" class="link-action">Repository ↗</a>`
+          : '';
+
         const liveBtn = item.live
           ? `<a href="${escapeHtml(item.live)}" target="_blank" rel="noopener noreferrer" class="link-action">Live Site ↗</a>`
           : '';
@@ -72,9 +76,7 @@
               <button type="button" class="link-action js-inspect" data-project-id="${escapeHtml(item.id)}">
                 Details →
               </button>
-              <a href="${escapeHtml(item.repo)}" target="_blank" rel="noopener noreferrer" class="link-action">
-                Repository ↗
-              </a>
+              ${repoBtn}
               ${liveBtn}
             </div>
           </article>

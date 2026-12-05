@@ -53,11 +53,11 @@ window.PORTFOLIO_DATA = {
       subtitle: 'E-Commerce Storefront & Cloudflare Workers / D1 Order Engine',
       category: 'Web',
       year: '2026',
-      stack: ['HTML/CSS/JS', 'Cloudflare Workers', 'D1 SQLite', 'Python'],
-      repo: 'https://github.com/hamza1802/lakhasli',
+      stack: ['HTML/CSS/JS', 'Cloudflare Workers', 'D1 SQLite', 'Python', 'Private Repo'],
+      repo: null,
       live: 'https://hamza1802.github.io/lakhasli/',
       image: null,
-      metrics: 'Live Storefront · Server-Authoritative Pricing · COD Fulfillment',
+      metrics: 'Live Storefront · Server-Authoritative Pricing · Private Repo',
       summary:
         'Production storefront and serverless order backend for Tunisian Baccalaureate summary booklets. Combines a single-file static bundle builder with a Cloudflare Worker + D1 admin dashboard and Shipper COD delivery sync.',
       highlights: [
