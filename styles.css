@@ -484,6 +484,41 @@ button {
   border-bottom: 1px solid var(--line);
 }
 
+.private-note {
+  margin-top: 28px;
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 28px;
+}
+
+.private-note-label {
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+.private-note-text {
+  margin: 0;
+  color: var(--ink-secondary);
+  font-size: 0.9rem;
+  flex: 1 1 420px;
+}
+
+.private-note-text a {
+  color: var(--ink);
+  font-weight: 500;
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.private-note-text a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
 /* STACK MATRIX */
 .stack-grid {
   display: grid;

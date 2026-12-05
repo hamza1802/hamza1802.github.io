@@ -27,7 +27,7 @@
 
     document.getElementById('meta-education').textContent = profile.education;
     document.getElementById('meta-location').textContent = profile.location;
-    document.getElementById('meta-count').textContent = `${projects.length} Public Projects`;
+    document.getElementById('meta-count').textContent = `${projects.length} Listed (+ Private)`;
     document.getElementById('meta-focus').textContent = profile.focus;
 
     document.getElementById('contact-github').href = profile.github;
@@ -151,7 +151,13 @@
       .map((t) => `<span class="tag">${escapeHtml(t)}</span>`)
       .join('');
 
-    document.getElementById('modal-repo').href = p.repo;
+    const repoEl = document.getElementById('modal-repo');
+    if (p.repo) {
+      repoEl.href = p.repo;
+      repoEl.hidden = false;
+    } else {
+      repoEl.hidden = true;
+    }
     const liveEl = document.getElementById('modal-live');
     if (p.live) {
       liveEl.href = p.live;

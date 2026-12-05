@@ -288,6 +288,25 @@ window.PORTFOLIO_DATA = {
         'Branch-per-lab progression covering encapsulation, inheritance, polymorphism, interfaces, and exceptions',
         'Validated console workflows and clean modular Java class hierarchies'
       ]
+    },
+    {
+      id: 'bloc-c',
+      index: '14',
+      name: 'bloc-c.com',
+      subtitle: 'Production Web Platform (Private Repository)',
+      category: 'Web',
+      year: '2026',
+      stack: ['Web', 'Production', 'Private Repo'],
+      repo: null,
+      live: 'https://bloc-c.com',
+      image: null,
+      metrics: 'Live Production · Private Codebase',
+      summary:
+        'Live web project shipped and maintained at bloc-c.com under a private repository.',
+      highlights: [
+        'Production web deployment accessible at bloc-c.com',
+        'Maintained in a private repository alongside client and internal tools'
+      ]
     }
   ]
 };
